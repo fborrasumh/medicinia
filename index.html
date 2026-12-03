@@ -58,7 +58,7 @@ h2{font-size:clamp(32px,4.6vw,56px)}p{margin:0 0 12px}a{color:var(--ink)}
     <p class="lead">Un programa para que cada asignatura de Medicina, Fisioterapia, Podología, Terapia Ocupacional y Enfermería tenga su app de aprendizaje con IA, hecha con su profesorado.</p>
     <p class="who"><b>Fernando Borrás Rocher</b> · Propuesta al equipo decanal · Facultad de Medicina, Universidad Miguel Hernández · diciembre de 2026</p>
   </div>
-  <div class="orb" id="orb" role="img" aria-label="Once apps ya publicadas alrededor de MedicinIA"></div>
+  <div class="orb" id="orb" role="img" aria-label="Once apps de asignatura y doce transversales ya publicadas alrededor de MedicinIA"></div>
 </div></section>
 
 <style>
@@ -79,7 +79,7 @@ h2{font-size:clamp(32px,4.6vw,56px)}p{margin:0 0 12px}a{color:var(--ink)}
 </div></section>
 
 <style>
-.apps{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin-top:22px}
+.apps{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));margin-top:22px}
 .app{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:transform .2s,border-color .2s}
 .app:hover,.app:focus-visible{transform:translateY(-2px);border-color:var(--acc)}
 .app b{font-size:17px}.app span{display:block;color:var(--soft);font-size:14px;margin-top:2px}
@@ -88,9 +88,24 @@ h2{font-size:clamp(32px,4.6vw,56px)}p{margin:0 0 12px}a{color:var(--ink)}
 </style>
 <section class="s" aria-label="Ya funciona"><div class="in">
   <p class="k">No partimos de cero</p>
-  <h2>Ya hay once apps en marcha en la Facultad</h2>
-  <div class="stats"><div><div class="big">11</div><span class="mut">apps publicadas</span></div><div><div class="big">3</div><span class="mut">idiomas en cada una</span></div><div><div class="big">DOI</div><span class="mut">citables en Zenodo, con su profesorado como coautor</span></div></div>
+  <h2>Ya hay once apps de asignatura en marcha en la Facultad</h2>
+  <div class="stats"><div><div class="big">11</div><span class="mut">apps de asignatura</span></div><div><div class="big">3</div><span class="mut">idiomas en cada una</span></div><div><div class="big">DOI</div><span class="mut">citables en Zenodo, con su profesorado como coautor</span></div></div>
   <div class="apps" id="apps"></div>
+  <p class="mut" style="margin-top:16px">Además, Fisioterapia, Podología, Terapia Ocupacional y Enfermería ya tienen herramientas de casos clínicos por titulación, y Podología evalúa con una de ellas sus estancias prácticas.</p>
+</div></section>
+
+<style>
+.tv{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:22px}
+.tv .card{display:flex;flex-direction:column;gap:8px}.tv .card>b{font-size:17px;margin:0}
+.tv .links{display:flex;flex-wrap:wrap;gap:6px}.tv .links a{font-size:13.5px;font-weight:600;text-decoration:none;padding:3px 10px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.06)}
+.tv .links a:hover,.tv .links a:focus-visible{border-color:var(--acc)}
+</style>
+<section class="s alt" aria-label="Apps transversales"><div class="in">
+  <p class="k">Para todas las titulaciones</p>
+  <h2>Y doce apps transversales que ya sirven a toda la Facultad</h2>
+  <p class="lead">Comunicación, seguridad y evidencia son comunes a Medicina, Fisioterapia, Podología, Terapia Ocupacional y Enfermería. Estas apps se enlazan desde cada asignatura en lugar de construirse otra vez.</p>
+  <div class="tv" id="tv"></div>
+  <p class="mut" style="margin-top:16px">Todas publicadas con DOI. Para las titulaciones que aún no tienen app de asignatura, son la puerta de entrada desde el primer día.</p>
 </div></section>
 
 <section class="s light" aria-label="El riesgo"><div class="in two">
@@ -122,9 +137,28 @@ h2{font-size:clamp(32px,4.6vw,56px)}p{margin:0 0 12px}a{color:var(--ink)}
     <div class="step"><b>Elige patrones</b><span>La IA recomienda; el profesor marca todos los que quiera.</span></div>
     <div class="step"><b>Entrevista</b><span>Solo sobre lo que la guía no dice. Con voz, si quiere.</span></div>
     <div class="step"><b>Decide la ficha</b><span>Acepta, cambia o descarta cada punto.</span></div>
-    <div class="step"><b>La envía</b><span>Ficha en Word y especificación lista para construir la app.</span></div>
+    <div class="step"><b>La envía en un clic</b><span>A la hoja de control del programa, con su ORCID y su conformidad como coautor.</span></div>
   </div>
   <p class="mut" style="margin-top:18px">Publicada con DOI 10.5281/zenodo.24760325 · <a href="https://github.com/fborrasumh/redisenia">github.com/fborrasumh/redisenia</a></p>
+</div></section>
+
+<style>
+.loop{margin-top:16px;display:flex;gap:12px;align-items:flex-start;color:var(--soft);font-size:15px;max-width:80ch}.loop b{color:#fff}
+.loop::before{content:"↺";flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--acc);color:var(--acc);font-weight:700}
+</style>
+<section class="s" aria-label="La fábrica"><div class="in">
+  <p class="k">De la ficha a la app, sin trabajo manual</p>
+  <h2>Cada noche, una fábrica convierte las fichas revisadas en apps publicadas</h2>
+  <p class="lead">El director del programa no construye apps una a una: marca la ficha como revisada y la fábrica hace el resto. El profesor solo vuelve a intervenir para revisar lo que ha salido.</p>
+  <div class="flow">
+    <div class="step"><b>Ficha revisada</b><span>La coordinación la marca en la hoja de control.</span></div>
+    <div class="step"><b>Construcción</b><span>Claude Code y la skill de apps, con el código de la asignatura como nombre.</span></div>
+    <div class="step"><b>Control automático</b><span>Contenido mínimo por patrón, tres idiomas, sin claves en el código.</span></div>
+    <div class="step"><b>En línea, con aviso</b><span>Todo empieza «pendiente de revisión» y no cuenta para la nota.</span></div>
+    <div class="step"><b>Revisión del responsable</b><span>Contenido a contenido: revisado, corregir o retirar.</span></div>
+    <div class="step"><b>DOI</b><span>Solo cuando no queda nada pendiente.</span></div>
+  </div>
+  <p class="loop"><span><b>Lo que el profesor pide corregir lo corrige la IA</b> y vuelve a él para que lo revise otra vez. Una app nunca recibe DOI con un solo caso, pregunta o imagen sin revisar.</span></p>
 </div></section>
 
 <style>
@@ -165,7 +199,7 @@ h2{font-size:clamp(32px,4.6vw,56px)}p{margin:0 0 12px}a{color:var(--ink)}
     <div class="card"><b>Cada estudiante, su clave</b><span class="mut">Como antes las fotocopias: el estudiante paga su uso de IA. La Facultad no reparte claves que no puede controlar.</span></div>
     <div class="card"><b>Nadie suspende por no pagar</b><span class="mut">Lo evaluable funciona sin clave. En una universidad pública, un coste fuera de la matrícula no puede decidir una nota.</span></div>
     <div class="card"><b>Los datos no salen del aula</b><span class="mut">Las apps no tienen servidor: el progreso se queda en el navegador. A la IA no viaja ningún dato identificativo.</span></div>
-    <div class="card"><b>Contenido clínico revisado</b><span class="mut">Cada ítem lleva su estado: generado, pendiente o revisado por el profesorado. Nada sin revisar se usa para evaluar.</span></div>
+    <div class="card"><b>Contenido clínico revisado</b><span class="mut">Cada caso, pregunta o imagen empieza «pendiente» y no cuenta para la nota hasta que el responsable lo revisa uno a uno.</span></div>
     <div class="card"><b>El profesorado, coautor</b><span class="mut">Cada app se publica con DOI y ORCID: es mérito docente citable.</span></div>
   </div>
 </div></section>
@@ -230,7 +264,7 @@ h2{font-size:clamp(32px,4.6vw,56px)}p{margin:0 0 12px}a{color:var(--ink)}
   <p class="k">Siguiente paso</p>
   <h2>En febrero de 2027, las primeras asignaturas de <em>cada titulación</em> ya aprenden con IA.</h2>
   <p class="lead">Solo hace falta un sí del equipo decanal y un interlocutor por titulación.</p>
-  <div class="cta"><span>Piloto: feb – jul 2027</span><span>RediseñIA lista para usar</span><span>f.borras@umh.es</span></div>
+  <div class="cta"><span>Piloto: feb – jul 2027</span><span>RediseñIA y la fábrica listas</span><span>f.borras@umh.es</span></div>
 </div></section>
 </main>
 
@@ -247,18 +281,23 @@ h2{font-size:clamp(32px,4.6vw,56px)}p{margin:0 0 12px}a{color:var(--ink)}
 const APPS=[
  ['ItinerarIA','Historia de la Medicina','Medicina','itineraria'],['Bioestadística','1964 Bioestadística','Medicina','bioestadistica'],['PyMedIA','Python con casos clínicos','Medicina','pymedia'],
  ['SindromIA','1931 Patología General','Medicina','sindromia'],['InmunIA','1947 Inmunología y Alergología','Medicina','inmunia'],['FamilIA','1960 Medicina Familiar y Comunitaria','Medicina','familia'],
- ['PreventIA','1963 Medicina Preventiva y Salud Pública','Medicina','preventia'],['NefrIA','Patología del Sistema Nefrourinario','Medicina','nefria'],['SalubrIA','2071 Salud Pública','Terapia Ocupacional','salubria'],
- ['SimLabIA','Simulación clínica con IA','Transversal','simlabia'],['DiagnostIA','Razonamiento diagnóstico','Transversal','diagnostia']];
+ ['PreventIA','1963 Medicina Preventiva y Salud Pública','Medicina','preventia'],['NefrIA','Patología del Sistema Nefrourinario','Medicina','nefria'],['EndocrinIA','1957 Patología del Sistema Endocrino y de la Nutrición','Medicina','endocrinia'],['PsicoMedIA','Psicología','Medicina','psicomedia'],['SalubrIA','2071 Salud Pública','Terapia Ocupacional','salubria']];
+const TV=[['Comunicación clínica','Entrevista, malas noticias con SPIKES, traspaso SBAR y entrevista motivacional.',[['Anamnesis','anamnesis_ai'],['Malas Noticias','malasnoticias_ai'],['SBAR','sbar_ai'],['Entrevista Motivacional','entrevistamotivacional_ai']]],
+ ['Simulación y razonamiento','Paciente virtual, diseño de simulaciones, diagnóstico secuencial y fisiopatología multiorgánica.',[['Paciente Virtual','pacientevirtual_ai'],['SimLabIA','simlabia'],['DiagnostIA','diagnostia'],['OrganIA','organia']]],
+ ['Urgencias','Triaje Manchester, monitor de constantes y NEWS2 en tiempo real.',[['Urgencias','urgencias_ai']]],
+ ['Seguridad y farmacología','Errores latentes y análisis causa-raíz; revisión del paciente polimedicado.',[['Seguridad del Paciente','seguridadpaciente_ai'],['Prescripción Segura','prescripcionsegura_ai']]],
+ ['Evidencia','De la pregunta clínica a una búsqueda reproducible en PubMed, Cochrane, Scopus y Web of Science.',[['EvidentIA','evidentia']]]];
 const PAT=[['Paciente simulado con voz','Anamnesis, comunicación y razonamiento clínico','FamilIA, ItinerarIA','Sin clave, con casos guionizados','#ffd27a'],
  ['Tutor de pistas','Problemas y ejercicios sin dar la solución','PyMedIA','Funciona sin clave','#7fe0c4'],
  ['Laboratorio o simulador','Pruebas, cálculos e interpretación','SindromIA, PreventIA','Funciona sin clave','#7fe0c4'],
  ['Diagnóstico por imagen','Radiología, dermatología, exploración','SindromIA','Funciona sin clave','#7fe0c4'],
  ['Feedback con rúbrica','Trabajos y casos escritos, confirmado por el profesor','SalubrIA','Necesita clave: formativo','#ff9e85'],
  ['Repetición espaciada','Repaso adaptativo para el examen','InmunIA','Funciona sin clave','#7fe0c4']];
-const ROAD=[['Preparación','dic 2026 – ene 2027',0,14,'Ficha, catálogo y acuerdo decanal','#b9dcd8'],['Piloto','feb – jul 2027',14,36,'6-8 asignaturas, al menos una por titulación','#ff7350'],
+const ROAD=[['Preparación','dic 2026 – ene 2027',0,14,'RediseñIA, fábrica y acuerdo decanal','#b9dcd8'],['Piloto','feb – jul 2027',14,36,'6-8 asignaturas, al menos una por titulación','#ff7350'],
  ['Extensión','sep 2027 – jul 2028',36,70,'1.º y 2.º curso de todas las titulaciones','#7fe0c4'],['Consolidación','sep 2028 – jul 2029',70,100,'Resto de cursos, evaluación y artículo','#ffd27a']];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('apps').innerHTML=APPS.map(a=>`<a class="app" href="https://fborrasumh.github.io/${a[3]}/"><b>${esc(a[0])}</b><span>${esc(a[1])}</span><em class="tag" style="font-style:normal">${esc(a[2])}</em></a>`).join('');
+document.getElementById('tv').innerHTML=TV.map(t=>`<div class="card"><b>${esc(t[0])}</b><span class="mut">${esc(t[1])}</span><span class="links">${t[2].map(a=>`<a href="https://fborrasumh.github.io/${a[1]}/">${esc(a[0])}</a>`).join('')}</span></div>`).join('');
 document.getElementById('pat').innerHTML=PAT.map(p=>`<div class="card"><b>${esc(p[0])}</b><span class="mut">${esc(p[1])}</span><span class="mut">Ya en: ${esc(p[2])}</span><span class="dot" style="--c:${p[4]}">${esc(p[3])}</span></div>`).join('');
 document.getElementById('road').innerHTML=ROAD.map(r=>`<div class="ph"><div class="lbl"><b>${esc(r[0])}</b><span>${esc(r[1])}</span><small>${esc(r[4])}</small></div><div class="track">${r[3]-r[2]>=30?`<i style="left:${r[2]}%;width:${r[3]-r[2]}%;--c:${r[5]}" title="${esc(r[4])}">${esc(r[4])}</i>`:`<i style="left:${r[2]}%;width:${r[3]-r[2]}%;--c:${r[5]}" title="${esc(r[4])}"></i><em style="left:calc(${r[3]}% + 14px)">${esc(r[4])}</em>`}</div></div>`).join('');
 /* constelación de apps */
@@ -267,7 +306,7 @@ const drawOrb=()=>{const n=APPS.length,c=200,R=150;let lines='',nodes='';
  APPS.forEach((a,i)=>{const t=-Math.PI/2+i*2*Math.PI/n,x=c+R*Math.cos(t),y=c+R*Math.sin(t),col=a[2]==='Medicina'?'#ff7350':a[2]==='Transversal'?'#ffd27a':'#7fe0c4';
   lines+=`<line x1="${c}" y1="${c}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="rgba(255,255,255,.18)" stroke-width="1"/>`;
   nodes+=`<g><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="21" fill="${col}" opacity=".16"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="9" fill="${col}"/><text x="${x.toFixed(1)}" y="${(y+(y>c?34:-24)).toFixed(1)}" text-anchor="middle" fill="#dff1ee" font-size="12.5" font-family="Inter,sans-serif">${esc(a[0])}</text></g>`;});
- orb.innerHTML=`<svg viewBox="-20 -20 440 440" aria-hidden="true"><defs><radialGradient id="gl"><stop offset="0" stop-color="#ff7350" stop-opacity=".55"/><stop offset="1" stop-color="#ff7350" stop-opacity="0"/></radialGradient></defs><circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="rgba(255,255,255,.12)" stroke-dasharray="3 6"/>${lines}<circle cx="${c}" cy="${c}" r="96" fill="url(#gl)"/><circle cx="${c}" cy="${c}" r="58" fill="#f4fbfa"/><text x="${c}" y="${c-2}" text-anchor="middle" fill="#0d4f55" font-size="26" font-family="'Instrument Serif',Georgia,serif">MedicinIA</text><text x="${c}" y="${c+20}" text-anchor="middle" fill="#0d4f55" font-size="11.5" font-family="Inter,sans-serif">11 apps en marcha</text>${nodes}</svg>`;};
+ orb.innerHTML=`<svg viewBox="-20 -20 440 440" aria-hidden="true"><defs><radialGradient id="gl"><stop offset="0" stop-color="#ff7350" stop-opacity=".55"/><stop offset="1" stop-color="#ff7350" stop-opacity="0"/></radialGradient></defs><circle cx="${c}" cy="${c}" r="${R}" fill="none" stroke="rgba(255,255,255,.12)" stroke-dasharray="3 6"/>${lines}<circle cx="${c}" cy="${c}" r="96" fill="url(#gl)"/><circle cx="${c}" cy="${c}" r="58" fill="#f4fbfa"/><text x="${c}" y="${c-2}" text-anchor="middle" fill="#0d4f55" font-size="26" font-family="'Instrument Serif',Georgia,serif">MedicinIA</text><text x="${c}" y="${c+20}" text-anchor="middle" fill="#0d4f55" font-size="11.5" font-family="Inter,sans-serif">11 + 12 apps</text>${nodes}</svg>`;};
 drawOrb();
 /* navegación */
 const deck=document.getElementById('deck'),S=[...deck.children].filter(x=>x.tagName==='SECTION'),cnt=document.getElementById('cnt'),bar=document.getElementById('bar');
